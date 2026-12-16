@@ -54,3 +54,8 @@ Each row is one participant. The main columns are:
 | clinical and demographic columns | CAARMS, PANSS, HAM-A (`Anxiety`), HAM-D (`Depression`), SOFAS, IQ, ethnicity |
 
 ROIs: amygdala, anterior cingulate, associative striatum, globus pallidus, hippocampus, midbrain, nucleus accumbens and orbitofrontal cortex. Participants without usable data for a modality have empty cells for it and are excluded from that modality's analyses.
+
+## License
+
+Code: MIT License (see `LICENSE`).
+Data (`data/final_sheet_v5.xlsx`): Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/. 
